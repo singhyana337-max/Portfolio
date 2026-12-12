@@ -21,7 +21,7 @@ export const site = {
       'Whether I am filming a quick reel in dramatic lighting, putting together an effortless look, or sharing unscripted thoughts, I care most about keeping it real, expressive, and fun to watch.'
     ],
     niches: ['Fashion', 'Beauty', 'Dance', 'Lifestyle'],
-    statement: 'No fake perfection—just real moods, strong visuals, and content people actually feel.',
+    statement: 'Still figuring life out—just doing it with great lighting, good outfits, and better music.',
     stats: [
       { value: '14K+', label: 'Monthly views' },
       { value: '7.3K+', label: 'Unique viewers' },
