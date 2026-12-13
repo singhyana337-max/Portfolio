@@ -1,6 +1,7 @@
 import p1 from './assets/photo-1.jpeg'
 import p2 from './assets/photo-2.jpeg'
 import p3 from './assets/photo-3.jpeg'
+import video1 from './assets/video-1.mp4'
 import video2 from './assets/video-2.mp4'
 import portrait from './assets/portrait.jpeg'
 import thumb from './assets/video-thumb.svg'
@@ -48,7 +49,7 @@ export const videos = [
     id: 1,
     title: 'Desi Look & Transition Reel',
     image: p1,
-    src: 'https://www.instagram.com/reel/Df2NKajPfDw/',
+    src: video1,
     externalUrl: 'https://instagram.com/yana.unrehearsed',
     type: 'Instagram'
   },
