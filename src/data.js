@@ -1,6 +1,7 @@
 import p1 from './assets/photo-1.jpeg'
 import p2 from './assets/photo-2.jpeg'
 import p3 from './assets/photo-3.jpeg'
+import video2 from './assets/video-2.mp4'
 import portrait from './assets/portrait.jpeg'
 import thumb from './assets/video-thumb.svg'
 
