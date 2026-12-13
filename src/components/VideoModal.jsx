@@ -19,7 +19,11 @@ export default function VideoModal({ video, onClose }) {
     }
   }, [onClose])
 
-  const isInstagram = video.type === 'Instagram'
+  const isInstagram = video.src.includes('instagram.com')
+
+  const instagramUrl = isInstagram
+    ? `https://www.instagram.com/reel/${video.src.split('/reel/')[1]?.split('/')[0]}/embed`
+    : null
 
   return (
     <motion.div
@@ -35,10 +39,7 @@ export default function VideoModal({ video, onClose }) {
       <button
         type="button"
         className="icon-btn close"
-        onClick={(e) => {
-          e.stopPropagation()
-          onClose()
-        }}
+        onClick={onClose}
         aria-label="Close video"
       >
         <X size={26} />
@@ -55,13 +56,12 @@ export default function VideoModal({ video, onClose }) {
 
         {isInstagram ? (
           <iframe
-            src={`https://www.instagram.com/reel/${video.src.split('/reel/')[1]?.split('/')[0]}/embed`}
+            src={instagramUrl}
             title={video.title}
-            allow="autoplay; encrypted-media"
-            allowFullScreen
-            frameBorder="0"
             width="100%"
-            height="550"
+            height="600"
+            frameBorder="0"
+            allowFullScreen
           />
         ) : (
           <video
@@ -76,7 +76,7 @@ export default function VideoModal({ video, onClose }) {
 
         <a
           className="link-line"
-          href={video.externalUrl}
+          href={isInstagram ? video.src : video.externalUrl}
           target="_blank"
           rel="noopener noreferrer"
         >
