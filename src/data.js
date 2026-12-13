@@ -41,6 +41,7 @@ export const photos = [
 
 
 // ✏️ Add more videos (or Instagram Reels links) by appending here
+
 export const videos = [
   {
     id: 1,
@@ -48,15 +49,15 @@ export const videos = [
     image: p1,
     src: 'https://www.instagram.com/reel/Df2NKajPfDw/',
     externalUrl: 'https://instagram.com/yana.unrehearsed',
-    type: 'Reel'
+    type: 'Instagram'
   },
   {
     id: 2,
     title: 'Dance & Unfiltered Energy Reel',
     image: p2,
-    src: '/src/assets/video-2.mp4',
+    src: video2,
     externalUrl: 'https://instagram.com/yana.unrehearsed',
-    type: 'Reel'
+    type: 'Video'
   }
 ]
 
