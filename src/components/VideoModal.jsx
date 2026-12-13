@@ -5,11 +5,6 @@ import { X, ExternalLink } from 'lucide-react'
 
 export default function VideoModal({ video, onClose }) {
 
-  
-  console.log("VIDEO DATA:", video)
-  console.log("VIDEO SOURCE:", video.src)
-  console.log("IS INSTAGRAM:", video.src.includes('instagram.com'))
-
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') onClose()
