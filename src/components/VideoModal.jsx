@@ -19,6 +19,8 @@ export default function VideoModal({ video, onClose }) {
     }
   }, [onClose])
 
+  const isInstagram = video.type === 'Instagram'
+
   return (
     <motion.div
       className="overlay"
@@ -30,8 +32,6 @@ export default function VideoModal({ video, onClose }) {
       exit={{ opacity: 0 }}
       onClick={onClose}
     >
-
-      {/* Close Button */}
       <button
         type="button"
         className="icon-btn close"
@@ -44,7 +44,6 @@ export default function VideoModal({ video, onClose }) {
         <X size={26} />
       </button>
 
-      {/* Video Player */}
       <motion.div
         className="player"
         initial={{ y: 40, scale: 0.95, opacity: 0 }}
@@ -53,13 +52,27 @@ export default function VideoModal({ video, onClose }) {
         transition={{ duration: 0.4 }}
         onClick={(e) => e.stopPropagation()}
       >
-        <video
-          src={video.src}
-          controls
-          autoPlay
-          playsInline
-          poster={video.thumb}
-        />
+
+        {isInstagram ? (
+          <iframe
+            src={`https://www.instagram.com/reel/${video.src.split('/reel/')[1]?.split('/')[0]}/embed`}
+            title={video.title}
+            allow="autoplay; encrypted-media"
+            allowFullScreen
+            frameBorder="0"
+            width="100%"
+            height="550"
+          />
+        ) : (
+          <video
+            src={video.src}
+            controls
+            autoPlay
+            playsInline
+            preload="metadata"
+            poster={video.image}
+          />
+        )}
 
         <a
           className="link-line"
@@ -69,6 +82,7 @@ export default function VideoModal({ video, onClose }) {
         >
           Watch on Instagram <ExternalLink size={16} />
         </a>
+
       </motion.div>
     </motion.div>
   )
