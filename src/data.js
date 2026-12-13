@@ -51,7 +51,7 @@ export const videos = [
     image: p1,
     src: video1,
     externalUrl: 'https://instagram.com/yana.unrehearsed',
-    type: 'Instagram'
+    type: 'Video'
   },
   {
     id: 2,
