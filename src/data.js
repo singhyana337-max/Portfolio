@@ -46,7 +46,7 @@ export const videos = [
     id: 1,
     title: 'Desi Look & Transition Reel',
     image: p1,
-    src: 'https://www.instagram.com/reel/Df2NKajPfDw/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
+    src: 'https://www.instagram.com/reel/Df2NKajPfDw/',
     externalUrl: 'https://instagram.com/yana.unrehearsed',
     type: 'Reel'
   },
